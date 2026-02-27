@@ -1,0 +1,131 @@
+body {
+     background: #fefbf1;
+}
+.container {
+    max-width: 1056px;
+    margin: 0 auto;
+}
+.header {
+    background: #fefbf1;
+    padding: 20px 0;
+}
+.header__menu {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    column-gap: 40px;
+   
+}
+/* HERO */
+
+.hero__desc {
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 400%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #703412;
+}
+.hero__title {
+    padding-left: 20px;
+    max-width: 800px;
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 110%;
+    color: #703412;
+}
+
+/* HERO */
+/* BRAND */
+.brandd__title {
+    max-width: 450px;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 130%;
+    color: #703412;
+    margin:120px 0 194px;
+}
+.brand__cards {
+    /* display: grid;
+    grid-template-columns: 1fr 1fr 1fr; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 86px 60px;
+
+}
+.card > img {
+    border-radius: 8px;
+    width: 100%;
+    max-width: 312px;
+    height: auto;
+}
+.brand__title {
+    padding: 30px 0 8px;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 125%;
+    color: #703412;
+    max-width: 256px;
+}
+.brand__desc {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: rgba(112, 52, 18, 0.72);
+    
+}
+/* BRAND */
+/* FOOTER */
+.footer {
+   margin-top: 122px;
+   
+    padding: 124px 0 20px;
+    background: #084935;
+}
+.footer__desc {
+    padding: 120px 0 24px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #fff;
+}
+.footer__title {
+    max-width: 674px;
+    font-weight: 400;
+    font-size: 31px;
+    line-height: 124%;
+    color: #fff;
+    padding-bottom: 110px;
+}
+.footer__nav {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 101px;
+}
+.footer__list {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+
+.years {
+    
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+    
+}
+.footer__bottom {
+    border-top: 1px solid  rgba(255, 255, 255, 0.16);
+    margin-top: -35px;
+    padding-top: 23px;
+
+}
+/* FOOTER */
